@@ -1,0 +1,6 @@
+#Ignore all compiled Java files in every folder
+*.class
+
+#Ignore IDE files
+.vscode/
+.idea/
